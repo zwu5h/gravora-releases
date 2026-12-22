@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.0.0",
+      "version": "1.1.0",
       "versionDate": "2026-12-22",
-      "versionDescription": "Erste Version mit sechs Etappen, Karriere, Meisterschaft, Zeitfahren, Testgelände und 3D-Garage.",
-      "size": 253509,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.0.0/Gravora.ipa",
+      "versionDescription": "Die Lenkung reagiert feiner und lässt sich schneller korrigieren. Mit der Handbremse kannst du auf Schotter driften. Auf dem Testgelände kannst du zwischen Schotter und Asphalt wechseln. Neu sind dosierbare Pedale, sechs überarbeitete Fahrzeugmodelle, ein aufgeräumtes Hauptmenü und ein kompakter Digitaltacho.",
+      "size": 364050,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.1.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.1.0",
+          "buildVersion": "2",
+          "date": "2026-12-22",
+          "localizedDescription": "Die Lenkung reagiert feiner und lässt sich schneller korrigieren. Mit der Handbremse kannst du auf Schotter driften. Auf dem Testgelände kannst du zwischen Schotter und Asphalt wechseln. Neu sind dosierbare Pedale, sechs überarbeitete Fahrzeugmodelle, ein aufgeräumtes Hauptmenü und ein kompakter Digitaltacho.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.1.0/Gravora.ipa",
+          "size": 364050,
+          "minOSVersion": "18.0",
+          "sha256": "290e3ed45bb0ce4b3c88516d55e94248bfa8e25895f5136125c0940793962e7d"
+        },
         {
           "version": "1.0.0",
           "buildVersion": "1",
