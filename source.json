@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.1.0",
+      "version": "1.2.0",
       "versionDate": "2026-12-22",
-      "versionDescription": "Die Lenkung reagiert feiner und lässt sich schneller korrigieren. Mit der Handbremse kannst du auf Schotter driften. Auf dem Testgelände kannst du zwischen Schotter und Asphalt wechseln. Neu sind dosierbare Pedale, sechs überarbeitete Fahrzeugmodelle, ein aufgeräumtes Hauptmenü und ein kompakter Digitaltacho.",
-      "size": 364050,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.1.0/Gravora.ipa",
+      "versionDescription": "Sechs neu gestaltete Etappen mit schmaleren Straßen, 74 Kurven und neun Spitzkehren. Pfeile, Entfernung und Hinweise wie »Links 1« oder »Hairpin rechts« helfen beim Einlenken. Die Lenkung reagiert direkter, nach dem Lösen der Handbremse lässt sich der Drift mit Gegenlenken abfangen. Auf dem Testgelände stehen Schotter und Asphalt zur Wahl. Bisherige Bestzeiten und Geister werden archiviert. Karriere, Garage und Guthaben bleiben erhalten.",
+      "size": 372887,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.2.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.2.0",
+          "buildVersion": "3",
+          "date": "2026-12-22",
+          "localizedDescription": "Sechs neu gestaltete Etappen mit schmaleren Straßen, 74 Kurven und neun Spitzkehren. Pfeile, Entfernung und Hinweise wie »Links 1« oder »Hairpin rechts« helfen beim Einlenken. Die Lenkung reagiert direkter, nach dem Lösen der Handbremse lässt sich der Drift mit Gegenlenken abfangen. Auf dem Testgelände stehen Schotter und Asphalt zur Wahl. Bisherige Bestzeiten und Geister werden archiviert. Karriere, Garage und Guthaben bleiben erhalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.2.0/Gravora.ipa",
+          "size": 372887,
+          "minOSVersion": "18.0",
+          "sha256": "a9a19e63e43007d50ac4bc939cdee9ab4803228391f57681858f38ee55c9c35d"
+        },
         {
           "version": "1.1.0",
           "buildVersion": "2",
