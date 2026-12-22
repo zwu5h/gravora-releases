@@ -1,0 +1,42 @@
+{
+  "name": "GRAVORA RALLY",
+  "identifier": "de.gravora.source",
+  "sourceURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
+  "tintColor": "FF5500",
+  "apps": [
+    {
+      "name": "GRAVORA RALLY",
+      "bundleIdentifier": "de.gravora.rally",
+      "developerName": "zwu5h",
+      "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
+      "tintColor": "FF5500",
+      "subtitle": "Sechs Länder, sechs Rallyefahrzeuge",
+      "localizedDescription": "Fahre gegen die Uhr, meistere Drift-Challenges und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
+        }
+      },
+      "version": "1.0.0",
+      "versionDate": "2026-12-22",
+      "versionDescription": "Erste Version mit sechs Etappen, Karriere, Meisterschaft, Zeitfahren, Testgelände und 3D-Garage.",
+      "size": 253509,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.0.0/Gravora.ipa",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "1",
+          "date": "2026-12-22",
+          "localizedDescription": "Erste Version mit sechs Etappen, Karriere, Meisterschaft, Zeitfahren, Testgelände und 3D-Garage.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.0.0/Gravora.ipa",
+          "size": 253509,
+          "minOSVersion": "18.0",
+          "sha256": "51d927a7a497c3488b4a7582d00be17b9e4654f18b08e9fdaa2a3b9ca0dc3f96"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
