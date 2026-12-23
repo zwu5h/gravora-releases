@@ -11,7 +11,7 @@
       "developerName": "zwu5h",
       "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
       "tintColor": "FF5500",
-      "subtitle": "Acht Länder, sechs Rallyefahrzeuge",
+      "subtitle": "Zwölf Länder, sechs Rallyefahrzeuge",
       "localizedDescription": "Fahre gegen die Uhr, meistere Drift-Challenges und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.8.0",
+      "version": "1.9.0",
       "versionDate": "2026-12-23",
-      "versionDescription": "Neu gestaltete Menüs mit durchscheinenden Flächen, ruhigem Blau und weniger Text, dazu eine offene Werkstatt in den Bergen. Die Strohballen auf der Fahrbahn sind entfernt. Leitplanken, Mauern und Zäune bremsen weich und kosten keine Zeit. Am offenen Rand bleibt alles bis 2,6 m neben der Straße straffrei. Wer weiter abkommt oder stark abkürzt, wird zurückgesetzt und erhält 3 Sekunden Strafe. Der Handbremsdrift fängt sich schon bei 15° Restwinkel. Der künstliche Rütteleffekt der Dachkamera ist entfernt.",
-      "size": 544253,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.8.0/Gravora.ipa",
+      "versionDescription": "Vier neue Etappen: Island, Kenia, Kanada und Schweiz. In allen Ländern ist die Umgebung jetzt gefüllt – Gelände bis zum Horizont, Wälder, Seen, Dörfer, Tiere, Servicepark, Werbebanden und parkende Autos. Die Strafe steht ohne Hintergrund oben im Bild, die Handbremse greift deutlich härter, und Regler, Schalter und Symbole sind neu gestaltet.",
+      "size": 721266,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.9.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.9.0",
+          "buildVersion": "11",
+          "date": "2026-12-23",
+          "localizedDescription": "Vier neue Etappen: Island, Kenia, Kanada und Schweiz. In allen Ländern ist die Umgebung jetzt gefüllt – Gelände bis zum Horizont, Wälder, Seen, Dörfer, Tiere, Servicepark, Werbebanden und parkende Autos. Die Strafe steht ohne Hintergrund oben im Bild, die Handbremse greift deutlich härter, und Regler, Schalter und Symbole sind neu gestaltet.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.9.0/Gravora.ipa",
+          "size": 721266,
+          "minOSVersion": "18.0",
+          "sha256": "02f2d0c37d7c032f67e7b09df4b33bb63a8c903bf080d6ff34868041e245fd72"
+        },
         {
           "version": "1.8.0",
           "buildVersion": "10",
