@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.2.0",
-      "versionDate": "2026-12-22",
-      "versionDescription": "Sechs neu gestaltete Etappen mit schmaleren Straßen, 74 Kurven und neun Spitzkehren. Pfeile, Entfernung und Hinweise wie »Links 1« oder »Hairpin rechts« helfen beim Einlenken. Die Lenkung reagiert direkter, nach dem Lösen der Handbremse lässt sich der Drift mit Gegenlenken abfangen. Auf dem Testgelände stehen Schotter und Asphalt zur Wahl. Bisherige Bestzeiten und Geister werden archiviert. Karriere, Garage und Guthaben bleiben erhalten.",
-      "size": 372887,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.2.0/Gravora.ipa",
+      "version": "1.3.0",
+      "versionDate": "2026-12-23",
+      "versionDescription": "Unter „Fahren“ wählst du den Modus und die Etappe direkt aus. Der Startknopf bleibt sichtbar. Die Lenkung reagiert bei hohem Tempo direkter, beim Anbremsen lässt sich das Heck leichter zum Rutschen bringen und nach dem Lösen der Handbremse baut sich die Haftung allmählich wieder auf. Alle sechs Etappen haben schmalere Straßen, Zuschauer und neue Landschaftsdetails. Auch die sechs Rallyeautos haben neue Details bekommen.",
+      "size": 418519,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.3.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.3.0",
+          "buildVersion": "4",
+          "date": "2026-12-23",
+          "localizedDescription": "Unter „Fahren“ wählst du den Modus und die Etappe direkt aus. Der Startknopf bleibt sichtbar. Die Lenkung reagiert bei hohem Tempo direkter, beim Anbremsen lässt sich das Heck leichter zum Rutschen bringen und nach dem Lösen der Handbremse baut sich die Haftung allmählich wieder auf. Alle sechs Etappen haben schmalere Straßen, Zuschauer und neue Landschaftsdetails. Auch die sechs Rallyeautos haben neue Details bekommen.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.3.0/Gravora.ipa",
+          "size": 418519,
+          "minOSVersion": "18.0",
+          "sha256": "c8d9e6369e6cbef9a8f8940ef772ae1a93ac71e8f521ec60f93faa03d502697a"
+        },
         {
           "version": "1.2.0",
           "buildVersion": "3",
