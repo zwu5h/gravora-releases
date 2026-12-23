@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.5.0",
+      "version": "1.6.0",
       "versionDate": "2026-12-23",
-      "versionDescription": "Mit den größeren Pfeiltasten steuerst du jetzt auch den Driftwinkel. Die Lenkung reagiert weicher und kürzere Gänge sorgen für mehr Beschleunigung. Alle sechs Etappen sind länger und haben neue Kuppen, Schikanen und Engstellen. Du kannst die Reifen direkt vor dem Start wechseln. Auf den neuen Strecken beginnen Bestzeiten und Geister von vorn. Karriere, Credits, Garage und Einstellungen bleiben erhalten.",
-      "size": 494881,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.5.0/Gravora.ipa",
+      "versionDescription": "Alle sechs Rallyeautos haben neue Karosserien und sind rund 13 % kleiner. Bei hohem Tempo lenkst du leichter ein und der Wagen reagiert schneller aufs Loslassen und Gegenlenken. Tippe aus der Startansicht dreimal auf das Kamerasymbol für die neue Fahreransicht. Lenkrad, Drehzahlmesser, Ganganzeige, Schalthebel und Scheibenwischer reagieren während der Fahrt.",
+      "size": 675094,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.6.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.6.0",
+          "buildVersion": "8",
+          "date": "2026-12-23",
+          "localizedDescription": "Alle sechs Rallyeautos haben neue Karosserien und sind rund 13 % kleiner. Bei hohem Tempo lenkst du leichter ein und der Wagen reagiert schneller aufs Loslassen und Gegenlenken. Tippe aus der Startansicht dreimal auf das Kamerasymbol für die neue Fahreransicht. Lenkrad, Drehzahlmesser, Ganganzeige, Schalthebel und Scheibenwischer reagieren während der Fahrt.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.6.0/Gravora.ipa",
+          "size": 675094,
+          "minOSVersion": "18.0",
+          "sha256": "83da438cc005749cd38664217cc3a866da4c86b3cb0c186983d59560a5d10784"
+        },
         {
           "version": "1.5.0",
           "buildVersion": "7",
