@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.3.0",
+      "version": "1.3.1",
       "versionDate": "2026-12-23",
-      "versionDescription": "Unter „Fahren“ wählst du den Modus und die Etappe direkt aus. Der Startknopf bleibt sichtbar. Die Lenkung reagiert bei hohem Tempo direkter, beim Anbremsen lässt sich das Heck leichter zum Rutschen bringen und nach dem Lösen der Handbremse baut sich die Haftung allmählich wieder auf. Alle sechs Etappen haben schmalere Straßen, Zuschauer und neue Landschaftsdetails. Auch die sechs Rallyeautos haben neue Details bekommen.",
-      "size": 418519,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.3.0/Gravora.ipa",
+      "versionDescription": "Die Autos lenken leichter ein. Nach einem kurzen Zug an der Handbremse kannst du den Drift mit Gas halten und den Winkel mit kleinen Lenkbewegungen steuern. Beim Gegenlenken richtet sich der Wagen sanfter auf. Zum Ausleiten nimm Gas weg oder lenke länger gegen.",
+      "size": 418737,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.3.1/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.3.1",
+          "buildVersion": "5",
+          "date": "2026-12-23",
+          "localizedDescription": "Die Autos lenken leichter ein. Nach einem kurzen Zug an der Handbremse kannst du den Drift mit Gas halten und den Winkel mit kleinen Lenkbewegungen steuern. Beim Gegenlenken richtet sich der Wagen sanfter auf. Zum Ausleiten nimm Gas weg oder lenke länger gegen.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.3.1/Gravora.ipa",
+          "size": 418737,
+          "minOSVersion": "18.0",
+          "sha256": "adc3835e0281dc023b1f8fb28068bbcb0b5f40d6b1a4a0ad988784c6e149a55b"
+        },
         {
           "version": "1.3.0",
           "buildVersion": "4",
