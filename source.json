@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.7.0",
+      "version": "1.8.0",
       "versionDate": "2026-12-23",
-      "versionDescription": "Die originalen Low-Poly-Autos sind zurück, mit aktivem Cockpit und einzeln drehenden Rädern. Nach dem Lösen der Handbremse die Lenkung zur Mitte führen oder gegenlenken. Bei 10° Restwinkel endet der Drift automatisch. In der Pause zwischen Pfeilen, Touch-Lenkrad und Gyro wechseln. Neue Menüs, übersichtlichere Zeitmessung, größerer Pedalsatz und kleinere Tempoanzeige. Unter Optionen → Ton kannst du eine deutsche iPhone-Stimme wählen. Neu unter Fahren sind zwei schmale Pro-Etappen mit 58 Kurven in Italien und Wales. Bestehende Bestzeiten bleiben erhalten.",
-      "size": 543308,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.7.0/Gravora.ipa",
+      "versionDescription": "Neu gestaltete Menüs mit durchscheinenden Flächen, ruhigem Blau und weniger Text, dazu eine offene Werkstatt in den Bergen. Die Strohballen auf der Fahrbahn sind entfernt. Leitplanken, Mauern und Zäune bremsen weich und kosten keine Zeit. Am offenen Rand bleibt alles bis 2,6 m neben der Straße straffrei. Wer weiter abkommt oder stark abkürzt, wird zurückgesetzt und erhält 3 Sekunden Strafe. Der Handbremsdrift fängt sich schon bei 15° Restwinkel. Der künstliche Rütteleffekt der Dachkamera ist entfernt.",
+      "size": 544253,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.8.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.8.0",
+          "buildVersion": "10",
+          "date": "2026-12-23",
+          "localizedDescription": "Neu gestaltete Menüs mit durchscheinenden Flächen, ruhigem Blau und weniger Text, dazu eine offene Werkstatt in den Bergen. Die Strohballen auf der Fahrbahn sind entfernt. Leitplanken, Mauern und Zäune bremsen weich und kosten keine Zeit. Am offenen Rand bleibt alles bis 2,6 m neben der Straße straffrei. Wer weiter abkommt oder stark abkürzt, wird zurückgesetzt und erhält 3 Sekunden Strafe. Der Handbremsdrift fängt sich schon bei 15° Restwinkel. Der künstliche Rütteleffekt der Dachkamera ist entfernt.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.8.0/Gravora.ipa",
+          "size": 544253,
+          "minOSVersion": "18.0",
+          "sha256": "73560bb1d6600e5dccc086a190718bdd76cb03727a3850e81c19b2ddf9be9ae5"
+        },
         {
           "version": "1.7.0",
           "buildVersion": "9",
