@@ -19,12 +19,32 @@
           "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.3.1",
+      "version": "1.5.0",
       "versionDate": "2026-12-23",
-      "versionDescription": "Die Autos lenken leichter ein. Nach einem kurzen Zug an der Handbremse kannst du den Drift mit Gas halten und den Winkel mit kleinen Lenkbewegungen steuern. Beim Gegenlenken richtet sich der Wagen sanfter auf. Zum Ausleiten nimm Gas weg oder lenke länger gegen.",
-      "size": 418737,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.3.1/Gravora.ipa",
+      "versionDescription": "Mit den größeren Pfeiltasten steuerst du jetzt auch den Driftwinkel. Die Lenkung reagiert weicher und kürzere Gänge sorgen für mehr Beschleunigung. Alle sechs Etappen sind länger und haben neue Kuppen, Schikanen und Engstellen. Du kannst die Reifen direkt vor dem Start wechseln. Auf den neuen Strecken beginnen Bestzeiten und Geister von vorn. Karriere, Credits, Garage und Einstellungen bleiben erhalten.",
+      "size": 494881,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.5.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.5.0",
+          "buildVersion": "7",
+          "date": "2026-12-23",
+          "localizedDescription": "Mit den größeren Pfeiltasten steuerst du jetzt auch den Driftwinkel. Die Lenkung reagiert weicher und kürzere Gänge sorgen für mehr Beschleunigung. Alle sechs Etappen sind länger und haben neue Kuppen, Schikanen und Engstellen. Du kannst die Reifen direkt vor dem Start wechseln. Auf den neuen Strecken beginnen Bestzeiten und Geister von vorn. Karriere, Credits, Garage und Einstellungen bleiben erhalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.5.0/Gravora.ipa",
+          "size": 494881,
+          "minOSVersion": "18.0",
+          "sha256": "15957e500c68c586557d6e4286dd847c67f69e2920a9553a35e18db954a16c84"
+        },
+        {
+          "version": "1.4.0",
+          "buildVersion": "6",
+          "date": "2026-12-23",
+          "localizedDescription": "Die größeren Lenktasten reagieren direkter. Die Handbremse greift kräftiger und löst beim Geradeausfahren keinen Drift aus. In Kurven bestimmst du mit der Zugdauer, wie weit das Heck ausbricht. Nach dem Lösen kannst du weiterrutschen und den Wagen mit Gegenlenken abfangen. Alle sechs Autos sind kleiner und flacher. Die Menüs sind überarbeitet und die Reifen lassen sich direkt vor dem Start wechseln.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.4.0/Gravora.ipa",
+          "size": 447527,
+          "minOSVersion": "18.0",
+          "sha256": "c595e597087d02b147576c8b312b949c389897a3075e382a520774655bfa13db"
+        },
         {
           "version": "1.3.1",
           "buildVersion": "5",
