@@ -11,20 +11,30 @@
       "developerName": "zwu5h",
       "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
       "tintColor": "FF5500",
-      "subtitle": "Sechs Länder, sechs Rallyefahrzeuge",
+      "subtitle": "Acht Länder, sechs Rallyefahrzeuge",
       "localizedDescription": "Fahre gegen die Uhr, meistere Drift-Challenges und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
-          "NSMotionUsageDescription": "Die Neigung des iPhones steuert dein Rallyefahrzeug."
+          "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.6.0",
+      "version": "1.7.0",
       "versionDate": "2026-12-23",
-      "versionDescription": "Alle sechs Rallyeautos haben neue Karosserien und sind rund 13 % kleiner. Bei hohem Tempo lenkst du leichter ein und der Wagen reagiert schneller aufs Loslassen und Gegenlenken. Tippe aus der Startansicht dreimal auf das Kamerasymbol für die neue Fahreransicht. Lenkrad, Drehzahlmesser, Ganganzeige, Schalthebel und Scheibenwischer reagieren während der Fahrt.",
-      "size": 675094,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.6.0/Gravora.ipa",
+      "versionDescription": "Die originalen Low-Poly-Autos sind zurück, mit aktivem Cockpit und einzeln drehenden Rädern. Nach dem Lösen der Handbremse die Lenkung zur Mitte führen oder gegenlenken. Bei 10° Restwinkel endet der Drift automatisch. In der Pause zwischen Pfeilen, Touch-Lenkrad und Gyro wechseln. Neue Menüs, übersichtlichere Zeitmessung, größerer Pedalsatz und kleinere Tempoanzeige. Unter Optionen → Ton kannst du eine deutsche iPhone-Stimme wählen. Neu unter Fahren sind zwei schmale Pro-Etappen mit 58 Kurven in Italien und Wales. Bestehende Bestzeiten bleiben erhalten.",
+      "size": 543308,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.7.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.7.0",
+          "buildVersion": "9",
+          "date": "2026-12-23",
+          "localizedDescription": "Die originalen Low-Poly-Autos sind zurück, mit aktivem Cockpit und einzeln drehenden Rädern. Nach dem Lösen der Handbremse die Lenkung zur Mitte führen oder gegenlenken. Bei 10° Restwinkel endet der Drift automatisch. In der Pause zwischen Pfeilen, Touch-Lenkrad und Gyro wechseln. Neue Menüs, übersichtlichere Zeitmessung, größerer Pedalsatz und kleinere Tempoanzeige. Unter Optionen → Ton kannst du eine deutsche iPhone-Stimme wählen. Neu unter Fahren sind zwei schmale Pro-Etappen mit 58 Kurven in Italien und Wales. Bestehende Bestzeiten bleiben erhalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.7.0/Gravora.ipa",
+          "size": 543308,
+          "minOSVersion": "18.0",
+          "sha256": "3a43b53108f5b081292b092ed6e5b6f0da3f48d49e0a7623d817dc8295c18316"
+        },
         {
           "version": "1.6.0",
           "buildVersion": "8",
