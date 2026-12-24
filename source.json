@@ -11,7 +11,7 @@
       "developerName": "zwu5h",
       "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
       "tintColor": "FF5500",
-      "subtitle": "Zwölf Länder, sechs Rallyefahrzeuge",
+      "subtitle": "16 Länder, sechs Rallyefahrzeuge",
       "localizedDescription": "Fahre gegen die Uhr, meistere Drift-Challenges und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.9.0",
-      "versionDate": "2026-12-23",
-      "versionDescription": "Vier neue Etappen: Island, Kenia, Kanada und Schweiz. In allen Ländern ist die Umgebung jetzt gefüllt – Gelände bis zum Horizont, Wälder, Seen, Dörfer, Tiere, Servicepark, Werbebanden und parkende Autos. Die Strafe steht ohne Hintergrund oben im Bild, die Handbremse greift deutlich härter, und Regler, Schalter und Symbole sind neu gestaltet.",
-      "size": 721266,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.9.0/Gravora.ipa",
+      "version": "1.10.0",
+      "versionDate": "2026-12-24",
+      "versionDescription": "Vier neue Etappen in Norwegen, Portugal, Slowenien und Neuseeland, darunter zwei Pro-Strecken mit je 32 Kurven. Wähle Bronze, Silber oder Gold für deinen Wagen, vergleiche deine Zwischenzeiten und sammle Extra-XP für saubere Sektoren. Straffere Zielzeiten, kleinere Siegprämien und direkter Wechsel zur nächsten Etappe. Fans und Flaggen reagieren auf deine Fahrt. Alle sechs Autos haben glattere Stoßfänger, versenkte Felgen und bewegliche Schmutzfänger. Drei Modelle tragen eine federnde Dachantenne. Die Heckkennzeichen sind entfernt. Auf allen 16 Strecken bleibt das Gelände bis hinter die Ziellinie geschlossen.",
+      "size": 709203,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.10.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.10.0",
+          "buildVersion": "12",
+          "date": "2026-12-24",
+          "localizedDescription": "Vier neue Etappen in Norwegen, Portugal, Slowenien und Neuseeland, darunter zwei Pro-Strecken mit je 32 Kurven. Wähle Bronze, Silber oder Gold für deinen Wagen, vergleiche deine Zwischenzeiten und sammle Extra-XP für saubere Sektoren. Straffere Zielzeiten, kleinere Siegprämien und direkter Wechsel zur nächsten Etappe. Fans und Flaggen reagieren auf deine Fahrt. Alle sechs Autos haben glattere Stoßfänger, versenkte Felgen und bewegliche Schmutzfänger. Drei Modelle tragen eine federnde Dachantenne. Die Heckkennzeichen sind entfernt. Auf allen 16 Strecken bleibt das Gelände bis hinter die Ziellinie geschlossen.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.10.0/Gravora.ipa",
+          "size": 709203,
+          "minOSVersion": "18.0",
+          "sha256": "65e0fdc59e50dc1dbb957e2302b109176713681a32e9f4da83aaffe675879eaa"
+        },
         {
           "version": "1.9.0",
           "buildVersion": "11",
