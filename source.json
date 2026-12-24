@@ -11,20 +11,30 @@
       "developerName": "zwu5h",
       "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
       "tintColor": "FF5500",
-      "subtitle": "16 Länder, sechs Rallyefahrzeuge",
-      "localizedDescription": "Fahre gegen die Uhr, meistere Drift-Challenges und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
+      "subtitle": "16 Länder, acht Rallyefahrzeuge",
+      "localizedDescription": "Wähle auf der freien Tour deine nächste Strecke, fahre gegen die Uhr und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.11.0",
+      "version": "1.12.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "Zwei neue Instrumentalstücke begleiten dich offline durch die Rallye. „Service Park“ läuft im Menü, in der Garage und nach dem Zieleinlauf. Beim Start geht die Musik in den schnelleren Track „Redline“ über. Bei Ansagen und in der Pause wird sie automatisch leiser. Unter Optionen → Ton kannst du die Musik separat regeln oder ganz ausschalten. Deine bisherige Gesamtlautstärke bleibt erhalten.",
-      "size": 4311398,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.11.0/Gravora.ipa",
+      "versionDescription": "Alle acht Wagen haben ein runderes Heck mit neu geformten Rückleuchten und Stoßfängern. Beim Händler stehen der leichte Luma S2 und das Heckantriebs-Coupé Orion VX bereit. In der freien Tour wählst du im Ziel zwischen zwei Strecken und kannst direkt den Wagen wechseln. Passende Reifen gibt es automatisch. Ohne Zeitdruck sammelst du Credits und XP für die gefahrenen Kilometer. Das Hauptmenü zeigt deinen Fortschritt, unter „Alle Etappen“ erreichst du jedes der 16 Länder direkt.",
+      "size": 4393333,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.12.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.12.0",
+          "buildVersion": "14",
+          "date": "2026-12-24",
+          "localizedDescription": "Alle acht Wagen haben ein runderes Heck mit neu geformten Rückleuchten und Stoßfängern. Beim Händler stehen der leichte Luma S2 und das Heckantriebs-Coupé Orion VX bereit. In der freien Tour wählst du im Ziel zwischen zwei Strecken und kannst direkt den Wagen wechseln. Passende Reifen gibt es automatisch. Ohne Zeitdruck sammelst du Credits und XP für die gefahrenen Kilometer. Das Hauptmenü zeigt deinen Fortschritt, unter „Alle Etappen“ erreichst du jedes der 16 Länder direkt.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.12.0/Gravora.ipa",
+          "size": 4393333,
+          "minOSVersion": "18.0",
+          "sha256": "cd9ea92f8829a277e07490ddf4db74cd264750bad1964ffd8e01c6a1f8ca404c"
+        },
         {
           "version": "1.11.0",
           "buildVersion": "13",
