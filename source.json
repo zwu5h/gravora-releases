@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.10.0",
+      "version": "1.11.0",
       "versionDate": "2026-12-24",
-      "versionDescription": "Vier neue Etappen in Norwegen, Portugal, Slowenien und Neuseeland, darunter zwei Pro-Strecken mit je 32 Kurven. Wähle Bronze, Silber oder Gold für deinen Wagen, vergleiche deine Zwischenzeiten und sammle Extra-XP für saubere Sektoren. Straffere Zielzeiten, kleinere Siegprämien und direkter Wechsel zur nächsten Etappe. Fans und Flaggen reagieren auf deine Fahrt. Alle sechs Autos haben glattere Stoßfänger, versenkte Felgen und bewegliche Schmutzfänger. Drei Modelle tragen eine federnde Dachantenne. Die Heckkennzeichen sind entfernt. Auf allen 16 Strecken bleibt das Gelände bis hinter die Ziellinie geschlossen.",
-      "size": 709203,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.10.0/Gravora.ipa",
+      "versionDescription": "Zwei neue Instrumentalstücke begleiten dich offline durch die Rallye. „Service Park“ läuft im Menü, in der Garage und nach dem Zieleinlauf. Beim Start geht die Musik in den schnelleren Track „Redline“ über. Bei Ansagen und in der Pause wird sie automatisch leiser. Unter Optionen → Ton kannst du die Musik separat regeln oder ganz ausschalten. Deine bisherige Gesamtlautstärke bleibt erhalten.",
+      "size": 4311398,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.11.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.11.0",
+          "buildVersion": "13",
+          "date": "2026-12-24",
+          "localizedDescription": "Zwei neue Instrumentalstücke begleiten dich offline durch die Rallye. „Service Park“ läuft im Menü, in der Garage und nach dem Zieleinlauf. Beim Start geht die Musik in den schnelleren Track „Redline“ über. Bei Ansagen und in der Pause wird sie automatisch leiser. Unter Optionen → Ton kannst du die Musik separat regeln oder ganz ausschalten. Deine bisherige Gesamtlautstärke bleibt erhalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.11.0/Gravora.ipa",
+          "size": 4311398,
+          "minOSVersion": "18.0",
+          "sha256": "4356f435350dc74c6b928cef6e3c12e3dc53cdffceb258a005df27ae6a02b586"
+        },
         {
           "version": "1.10.0",
           "buildVersion": "12",
