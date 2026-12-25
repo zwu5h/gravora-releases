@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.14.0",
+      "version": "1.15.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Drei neue Etappen ohne Leitplanken. Auf Red Gum in Australien geht es über sechs Kuppen und roten Schotter. Cedar Creek führt im Regen durch die Wälder Oregons. Auf der schmalen Pro-Etappe Las Piedras in Argentinien warten sechs Kehren. Alle drei findest du auf der Weltkarte und in der freien Tour. Die bisherigen 18 Etappen und deine Bestzeiten bleiben erhalten.",
-      "size": 4478416,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.14.0/Gravora.ipa",
+      "versionDescription": "Neue Menüs im Rallye-Stil mit Startnummernschildern, hellen Streckenkarten und orangefarbenen Starttasten. Im Rennen bleiben die Kurvenhinweise mittig. Ein Balken zeigt die letzten 100 Meter vor der Kurve. Der Tacho weicht der Lenkfläche aus, Gang und Drehzahl sind deutlicher markiert. Im Ziel kannst du alle Zwischenzeiten mit deiner gewählten Medaille vergleichen. Wechsle eigene Autos direkt in der Garage und vergleiche im Profil Wagenbestzeiten mit Etappenrekorden.",
+      "size": 4520969,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.15.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.15.0",
+          "buildVersion": "17",
+          "date": "2026-12-25",
+          "localizedDescription": "Neue Menüs im Rallye-Stil mit Startnummernschildern, hellen Streckenkarten und orangefarbenen Starttasten. Im Rennen bleiben die Kurvenhinweise mittig. Ein Balken zeigt die letzten 100 Meter vor der Kurve. Der Tacho weicht der Lenkfläche aus, Gang und Drehzahl sind deutlicher markiert. Im Ziel kannst du alle Zwischenzeiten mit deiner gewählten Medaille vergleichen. Wechsle eigene Autos direkt in der Garage und vergleiche im Profil Wagenbestzeiten mit Etappenrekorden.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.15.0/Gravora.ipa",
+          "size": 4520969,
+          "minOSVersion": "18.0",
+          "sha256": "33e6f58b91953aee8b5feed90561e729d3918729c9a3ec3d518b0689011a1575"
+        },
         {
           "version": "1.14.0",
           "buildVersion": "16",
