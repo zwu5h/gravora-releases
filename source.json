@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.16.0",
+      "version": "1.16.1",
       "versionDate": "2026-12-25",
-      "versionDescription": "Alle acht Rallyewagen haben klarere Dachlinien, schlankere Spiegel und eigene Rückleuchten mit integriertem Rückfahrlicht. Die Dekorstreifen sitzen jetzt tief an den Seiten. Haubeneinlässe und Heckflügel sind flacher. Lack und Glas spiegeln dezenter, entfernte Bergzüge nehmen etwas Himmelsfarbe auf. Deine Setups und das Fahrverhalten bleiben erhalten.",
-      "size": 4464778,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.16.0/Gravora.ipa",
+      "versionDescription": "Alle acht Wagen haben ein runderes Heck. Die Rückleuchten folgen der Wölbung, der Stoßfänger läuft an den Rädern schmaler aus. Das schlichte Kennzeichen sitzt in einer flachen Mulde und übernimmt automatisch die Startnummer aus deinem Setup.",
+      "size": 4485159,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.16.1/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.16.1",
+          "buildVersion": "19",
+          "date": "2026-12-25",
+          "localizedDescription": "Alle acht Wagen haben ein runderes Heck. Die Rückleuchten folgen der Wölbung, der Stoßfänger läuft an den Rädern schmaler aus. Das schlichte Kennzeichen sitzt in einer flachen Mulde und übernimmt automatisch die Startnummer aus deinem Setup.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.16.1/Gravora.ipa",
+          "size": 4485159,
+          "minOSVersion": "18.0",
+          "sha256": "7653bf8ccb3121ed6e87874e878169ccf8f4ba14ffbeb8a8e30794e47de46f9f"
+        },
         {
           "version": "1.16.0",
           "buildVersion": "18",
