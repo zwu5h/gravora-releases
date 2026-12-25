@@ -11,20 +11,30 @@
       "developerName": "zwu5h",
       "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
       "tintColor": "FF5500",
-      "subtitle": "16 Länder, acht Rallyefahrzeuge",
-      "localizedDescription": "Wähle auf der freien Tour deine nächste Strecke, fahre gegen die Uhr und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
+      "subtitle": "18 Länder, acht Rallyefahrzeuge",
+      "localizedDescription": "Wähle deine Etappe auf der Weltkarte, starte eine freie Tour, fahre gegen die Uhr und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
         "privacy": {
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.12.0",
-      "versionDate": "2026-12-24",
-      "versionDescription": "Alle acht Wagen haben ein runderes Heck mit neu geformten Rückleuchten und Stoßfängern. Beim Händler stehen der leichte Luma S2 und das Heckantriebs-Coupé Orion VX bereit. In der freien Tour wählst du im Ziel zwischen zwei Strecken und kannst direkt den Wagen wechseln. Passende Reifen gibt es automatisch. Ohne Zeitdruck sammelst du Credits und XP für die gefahrenen Kilometer. Das Hauptmenü zeigt deinen Fortschritt, unter „Alle Etappen“ erreichst du jedes der 16 Länder direkt.",
-      "size": 4393333,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.12.0/Gravora.ipa",
+      "version": "1.13.0",
+      "versionDate": "2026-12-25",
+      "versionDescription": "Unter Fahren öffnest du die neue Offline-Weltkarte mit 18 Etappen. Tippe auf Europa und wähle Österreich für sechs Asphaltkehren im Morgenlicht. In Chile geht es auf Schotter über fünf Kuppen durch die Atacama. Die Listenansicht zeigt alle Streckennamen, Beläge, Distanzen und deine Medaillen. In der freien Tour kommen länger nicht gefahrene Strecken häufiger zur Auswahl.",
+      "size": 4473147,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.13.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.13.0",
+          "buildVersion": "15",
+          "date": "2026-12-25",
+          "localizedDescription": "Unter Fahren öffnest du die neue Offline-Weltkarte mit 18 Etappen. Tippe auf Europa und wähle Österreich für sechs Asphaltkehren im Morgenlicht. In Chile geht es auf Schotter über fünf Kuppen durch die Atacama. Die Listenansicht zeigt alle Streckennamen, Beläge, Distanzen und deine Medaillen. In der freien Tour kommen länger nicht gefahrene Strecken häufiger zur Auswahl.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.13.0/Gravora.ipa",
+          "size": 4473147,
+          "minOSVersion": "18.0",
+          "sha256": "d8be64b457c73b621732be1fbcf6531fbf45748cbf4aad92bfdcf491f9f5ab91"
+        },
         {
           "version": "1.12.0",
           "buildVersion": "14",
