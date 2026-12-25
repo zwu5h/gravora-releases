@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.16.1",
+      "version": "1.17.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Alle acht Wagen haben ein runderes Heck. Die Rückleuchten folgen der Wölbung, der Stoßfänger läuft an den Rädern schmaler aus. Das schlichte Kennzeichen sitzt in einer flachen Mulde und übernimmt automatisch die Startnummer aus deinem Setup.",
-      "size": 4485159,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.16.1/Gravora.ipa",
+      "versionDescription": "Alle acht Rallyewagen haben neue Proportionen nach realen Fahrzeugmaßen. Der Kairo RS zeigt jetzt eine viertürige Silhouette mit abgesetztem Kofferraum. Jedes Modell hat eigene Achspositionen, Spurweiten, Fenster und Leuchten. Räder und Reifenspuren passen zur gewählten Karosserie. Die runden Heckpartien, Kennzeichen, Setups und das Fahrverhalten bleiben erhalten.",
+      "size": 4494665,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.17.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.17.0",
+          "buildVersion": "20",
+          "date": "2026-12-25",
+          "localizedDescription": "Alle acht Rallyewagen haben neue Proportionen nach realen Fahrzeugmaßen. Der Kairo RS zeigt jetzt eine viertürige Silhouette mit abgesetztem Kofferraum. Jedes Modell hat eigene Achspositionen, Spurweiten, Fenster und Leuchten. Räder und Reifenspuren passen zur gewählten Karosserie. Die runden Heckpartien, Kennzeichen, Setups und das Fahrverhalten bleiben erhalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.17.0/Gravora.ipa",
+          "size": 4494665,
+          "minOSVersion": "18.0",
+          "sha256": "d5eb725c81bcae3dbc1c6e027ca43bfb13e6a48fee958551273de3b8c7f6baa2"
+        },
         {
           "version": "1.16.1",
           "buildVersion": "19",
