@@ -11,7 +11,7 @@
       "developerName": "zwu5h",
       "iconURL": "https://raw.githubusercontent.com/zwu5h/gravora-releases/main/AppIcon.png",
       "tintColor": "FF5500",
-      "subtitle": "18 Länder, acht Rallyefahrzeuge",
+      "subtitle": "21 Länder, acht Rallyefahrzeuge",
       "localizedDescription": "Wähle deine Etappe auf der Weltkarte, starte eine freie Tour, fahre gegen die Uhr und tune deinen Wagen in der 3D-Garage. Offline spielbar im Querformat.",
       "appPermissions": {
         "entitlements": [],
@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.13.0",
+      "version": "1.14.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Unter Fahren öffnest du die neue Offline-Weltkarte mit 18 Etappen. Tippe auf Europa und wähle Österreich für sechs Asphaltkehren im Morgenlicht. In Chile geht es auf Schotter über fünf Kuppen durch die Atacama. Die Listenansicht zeigt alle Streckennamen, Beläge, Distanzen und deine Medaillen. In der freien Tour kommen länger nicht gefahrene Strecken häufiger zur Auswahl.",
-      "size": 4473147,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.13.0/Gravora.ipa",
+      "versionDescription": "Drei neue Etappen ohne Leitplanken. Auf Red Gum in Australien geht es über sechs Kuppen und roten Schotter. Cedar Creek führt im Regen durch die Wälder Oregons. Auf der schmalen Pro-Etappe Las Piedras in Argentinien warten sechs Kehren. Alle drei findest du auf der Weltkarte und in der freien Tour. Die bisherigen 18 Etappen und deine Bestzeiten bleiben erhalten.",
+      "size": 4478416,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.14.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.14.0",
+          "buildVersion": "16",
+          "date": "2026-12-25",
+          "localizedDescription": "Drei neue Etappen ohne Leitplanken. Auf Red Gum in Australien geht es über sechs Kuppen und roten Schotter. Cedar Creek führt im Regen durch die Wälder Oregons. Auf der schmalen Pro-Etappe Las Piedras in Argentinien warten sechs Kehren. Alle drei findest du auf der Weltkarte und in der freien Tour. Die bisherigen 18 Etappen und deine Bestzeiten bleiben erhalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.14.0/Gravora.ipa",
+          "size": 4478416,
+          "minOSVersion": "18.0",
+          "sha256": "e4959307e2bbaccf552b2d53493ed4b9335c9717dc7c746282a1c326b9ca222b"
+        },
         {
           "version": "1.13.0",
           "buildVersion": "15",
