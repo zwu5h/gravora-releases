@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.15.0",
+      "version": "1.16.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Neue Menüs im Rallye-Stil mit Startnummernschildern, hellen Streckenkarten und orangefarbenen Starttasten. Im Rennen bleiben die Kurvenhinweise mittig. Ein Balken zeigt die letzten 100 Meter vor der Kurve. Der Tacho weicht der Lenkfläche aus, Gang und Drehzahl sind deutlicher markiert. Im Ziel kannst du alle Zwischenzeiten mit deiner gewählten Medaille vergleichen. Wechsle eigene Autos direkt in der Garage und vergleiche im Profil Wagenbestzeiten mit Etappenrekorden.",
-      "size": 4520969,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.15.0/Gravora.ipa",
+      "versionDescription": "Alle acht Rallyewagen haben klarere Dachlinien, schlankere Spiegel und eigene Rückleuchten mit integriertem Rückfahrlicht. Die Dekorstreifen sitzen jetzt tief an den Seiten. Haubeneinlässe und Heckflügel sind flacher. Lack und Glas spiegeln dezenter, entfernte Bergzüge nehmen etwas Himmelsfarbe auf. Deine Setups und das Fahrverhalten bleiben erhalten.",
+      "size": 4464778,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.16.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.16.0",
+          "buildVersion": "18",
+          "date": "2026-12-25",
+          "localizedDescription": "Alle acht Rallyewagen haben klarere Dachlinien, schlankere Spiegel und eigene Rückleuchten mit integriertem Rückfahrlicht. Die Dekorstreifen sitzen jetzt tief an den Seiten. Haubeneinlässe und Heckflügel sind flacher. Lack und Glas spiegeln dezenter, entfernte Bergzüge nehmen etwas Himmelsfarbe auf. Deine Setups und das Fahrverhalten bleiben erhalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.16.0/Gravora.ipa",
+          "size": 4464778,
+          "minOSVersion": "18.0",
+          "sha256": "9cffea2277bf29267a5726433c82a3231256d7cb4382425f811f97f450f046cb"
+        },
         {
           "version": "1.15.0",
           "buildVersion": "17",
