@@ -19,12 +19,22 @@
           "NSMotionUsageDescription": "Die Drehung des iPhones über das Gyroskop steuert dein Rallyefahrzeug."
         }
       },
-      "version": "1.17.0",
+      "version": "1.18.0",
       "versionDate": "2026-12-25",
-      "versionDescription": "Alle acht Rallyewagen haben neue Proportionen nach realen Fahrzeugmaßen. Der Kairo RS zeigt jetzt eine viertürige Silhouette mit abgesetztem Kofferraum. Jedes Modell hat eigene Achspositionen, Spurweiten, Fenster und Leuchten. Räder und Reifenspuren passen zur gewählten Karosserie. Die runden Heckpartien, Kennzeichen, Setups und das Fahrverhalten bleiben erhalten.",
-      "size": 4494665,
-      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.17.0/Gravora.ipa",
+      "versionDescription": "Neuer deutscher Beifahrer mit gesprochenem Countdown und kurzen Rallye-Ansagen. Der Helmfunk lässt sich unter Optionen → Ton ausschalten, dann hörst du die Stimme direkt. Alle acht Autos haben einen kräftigeren, drehzahlabhängigen Motor mit hörbaren Lastwechseln, Turbo und Schaltvorgängen. Reifen, Schotter, Fahrtwind, Regen, Publikum, Landungen und Treffer klingen neu. Während der Ansagen werden Motor und Musik leiser. Alle Sounds sind offline enthalten.",
+      "size": 6065583,
+      "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.18.0/Gravora.ipa",
       "versions": [
+        {
+          "version": "1.18.0",
+          "buildVersion": "21",
+          "date": "2026-12-25",
+          "localizedDescription": "Neuer deutscher Beifahrer mit gesprochenem Countdown und kurzen Rallye-Ansagen. Der Helmfunk lässt sich unter Optionen → Ton ausschalten, dann hörst du die Stimme direkt. Alle acht Autos haben einen kräftigeren, drehzahlabhängigen Motor mit hörbaren Lastwechseln, Turbo und Schaltvorgängen. Reifen, Schotter, Fahrtwind, Regen, Publikum, Landungen und Treffer klingen neu. Während der Ansagen werden Motor und Musik leiser. Alle Sounds sind offline enthalten.",
+          "downloadURL": "https://github.com/zwu5h/gravora-releases/releases/download/v1.18.0/Gravora.ipa",
+          "size": 6065583,
+          "minOSVersion": "18.0",
+          "sha256": "9fb675cc168aca43e07c4dd882056fba9239f5c6932ec22cae513b00082c7a60"
+        },
         {
           "version": "1.17.0",
           "buildVersion": "20",
